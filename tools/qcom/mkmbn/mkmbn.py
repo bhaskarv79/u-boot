@@ -87,6 +87,7 @@ boards: dict[bytes, MbnData] = {
     b"qcom,qcs615\0": MbnData(0x9FC00000, 6, SwId.uefi),  # Dragonwing IQ6
     b"qcom,ipq5424\0": MbnData(0x8a380000, 6, SwId.aboot),
     b"qcom,ipq9574\0": MbnData(0x4A240000, 6, SwId.aboot),
+    b"qcom,nord\0": MbnData(0xD8D00000, 7, SwId.uefi),  # Dragonwing IQ10
 
     # msm8916/apq8016 has an "aboot" partition but the process is the same
     # They use header version 3.
