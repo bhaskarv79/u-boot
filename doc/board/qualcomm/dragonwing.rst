@@ -6,15 +6,17 @@ Qualcomm DragonWing
 
 Qualcomm DragonWing boards are industrial-grade platforms targeting factory
 and edge applications. They span multiple product families, including
-IQ6, IQ8, IQ9, and Q8, which are based on Qualcomm QCS615, QCS8300 (Monaco),
-QCS9100, and QCS8550 series SoCs respectively
+IQ6, IQ8, IQ9, IQ10, and Q8, which are based on Qualcomm QCS615, QCS8300 (Monaco),
+QCS9100, Nord, and QCS8550 series SoCs respectively
 
 More information can be found on the `Qualcomm's IQ6 product page`_,
-`Qualcomm's IQ8 product page`_, `Qualcomm's IQ9 product page`_ and `Qualcomm's Q8 product page`_.
+`Qualcomm's IQ8 product page`_, `Qualcomm's IQ9 product page`_,
+`Qualcomm's IQ10 product page`_ and `Qualcomm's Q8 product page`_.
 
 .. _Qualcomm's IQ6 product page: https://docs.qualcomm.com/bundle/publicresource/87-83838-1_REV_A_Qualcomm_IQ6_Series_Product_Brief.pdf
 .. _Qualcomm's IQ8 product page: https://docs.qualcomm.com/bundle/publicresource/87-83839-1_REV_A_Qualcomm_IQ8_Series_Product_Brief________.pdf
 .. _Qualcomm's IQ9 product page: https://docs.qualcomm.com/bundle/publicresource/87-83840-1_REV_A_Qualcomm_IQ9_Series_Product_Brief.pdf
+.. _Qualcomm's IQ10 product page: https://www.qualcomm.com/internet-of-things/products/iq10-series/iq-10800
 .. _Qualcomm's Q8 product page: https://docs.qualcomm.com/doc/87-61717-1/87-61717-1_REV_D_Qualcomm_Dragonwing_QCS8550_QCM8550_Processors_Product_Brief.pdf
 
 Installation
@@ -53,6 +55,12 @@ Generate the default configuration for the IQ-9 platform:
 .. code-block:: bash
 
   $ make O=.output qcom_lemans_defconfig
+
+Generate the default configuration for the IQ-10 platform:
+
+.. code-block:: bash
+
+  $ make O=.output qcom_nord_defconfig
 
 Generate the default configuration for the Q8 platform:
 
